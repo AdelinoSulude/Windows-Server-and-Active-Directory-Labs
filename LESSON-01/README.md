@@ -267,16 +267,5 @@ After completing this lesson, I should be able to:
 - Identify and troubleshoot common domain-join problems.
 - Verify computer accounts using Active Directory Users and Computers.
 
-## 9. Completion Criteria
-
-This lesson is complete when:
-
-- [ ] Both Windows 11 Pro clients successfully join `corp.lab`.
-- [ ] Both clients can authenticate using domain accounts.
-- [ ] Both computer accounts are visible in Active Directory.
-- [ ] Network and DNS checks have been completed.
-- [ ] Practical screenshots have been added to the repository.
-
-**Status:** Pending Practical Execution
 
 **Technology Stack:** Windows Server 2022 | Windows 11 Pro | Active Directory Domain Services | DNS | PowerShell | Oracle VirtualBox
