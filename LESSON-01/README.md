@@ -242,20 +242,6 @@ Capture screenshots as you complete the practical work:
 6. PowerShell output showing domain membership on both clients.
 7. Active Directory Users and Computers showing both computer accounts.
 
-### Screenshot Directory
-
-```text
-LESSON-01/
-├── README.md
-└── screenshots/
-    ├── 01-domain-controller.png
-    ├── 02-client01-ipconfig.png
-    ├── 03-client02-ipconfig.png
-    ├── 04-client01-domain-join.png
-    ├── 05-client02-domain-join.png
-    └── 06-active-directory-computers.png
-```
-
 ## 8. Learning Outcomes
 
 After completing this lesson, I should be able to:
