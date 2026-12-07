@@ -210,7 +210,7 @@ On `WinSer2022-DC01`:
 5. Confirm that both computer accounts are present.
 
 Expected computer accounts:
-
+![Active Directory Domain Join](screenshots/06-active-directory-computers.png)
 ```text
 corp.lab
 └── Computers
