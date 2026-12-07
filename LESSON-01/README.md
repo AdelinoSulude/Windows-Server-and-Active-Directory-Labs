@@ -150,7 +150,7 @@ Machine: `DESKTOP-WIN10-1`
 10. Restart the computer.
 
 ### Step 6 — Join Client 02 to the Domain
-
+![Client 02 Domain Join](screenshots/05-client02-domain-join.png)
 Machine: `DESKTOP-WIN10-2`
 
 Repeat Step 5 using the same domain:
