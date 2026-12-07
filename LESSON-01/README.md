@@ -251,8 +251,7 @@ LESSON-01/
     ├── 03-client02-ipconfig.png
     ├── 04-client01-domain-join.png
     ├── 05-client02-domain-join.png
-    ├── 06-domain-membership.png
-    └── 07-active-directory-computers.png
+    └── 06-active-directory-computers.png
 ```
 
 ## 8. Learning Outcomes
