@@ -172,7 +172,7 @@ Add-Computer -DomainName "corp.lab" -Credential (Get-Credential) -Restart
 Enter credentials for an account authorized to join computers to the domain. Run the command separately on each client.
 
 ### Step 7 — Verify Domain Membership
-
+![Domain Membership](screenshots/07-Domain-Membership.png) 
 After restarting, sign in using a domain account. For example:
 
 ```text
