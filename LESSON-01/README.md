@@ -129,7 +129,8 @@ nltest /dsgetdc:corp.lab
 Expected result: the client discovers `WinSer2022-DC01` as a Domain Controller for `corp.lab`.
 
 ### Step 5 — Join Client 01 to the Domain
-
+### 3. Client 1
+![Client01](screenshots/02-client01-domain-join.png)
 Machine: `DESKTOP-WIN10-1`
 
 1. Sign in using a local administrator account.
