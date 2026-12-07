@@ -130,7 +130,7 @@ Expected result: the client discovers `WinSer2022-DC01` as a Domain Controller f
 
 ### Step 5 — Join Client 01 to the Domain
 ### 3. Client 1
-![Client 01 Domain Join](screenshots/02-client01-domain-join.png)
+![Client 01 Domain Join](screenshots/04-client01-domain-join.png)
 Machine: `DESKTOP-WIN10-1`
 
 1. Sign in using a local administrator account.
