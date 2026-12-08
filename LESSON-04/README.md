@@ -91,7 +91,7 @@ For this lab, use the following example schedule:
 
 | Day | Permitted Hours |
 |---|---|
-| Monday – Sunday | 08:00 – 17:00 |
+| Monday – Sunday | 12:00 – 12:00 |
 | Tuesday | Denied |
 
 **Note:** The Logon Hours interface uses hourly time slots. The selected intervals must reflect the intended schedule as closely as possible.
