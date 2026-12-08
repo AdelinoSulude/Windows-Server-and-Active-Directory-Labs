@@ -123,9 +123,13 @@ The lab clients are:
 
 - DESKTOP-WIN10-1
 - DESKTOP-WIN10-2
+- 
 ![Workstations OU](screenshots/03-workstations-ou.png)
+
 ![DESKTOP-WIN10-1 Moved](screenshots/04-desktop-win10-1-moved.png)
+
 ![DESKTOP-WIN10-2 Moved](screenshots/05-desktop-win10-2-moved.png)
+
 ### Task 6 – Understand OU Protection
 
 The Protect container from accidental deletion option helps prevent the accidental deletion of important Active Directory OUs.
