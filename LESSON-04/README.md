@@ -63,7 +63,7 @@ The `asulude` account should be allowed to sign in only to `DESKTOP-WIN10-1`.
 
 ### Evidence
 
-![Log On To Workstation Restrictions](screenshots/05-workstation-restriction.png)
+![Log On To Workstation Restrictions](screenshots/04-log-on-to.png)
 
 ---
 
@@ -116,6 +116,7 @@ Verify that the restrictions configured in Tasks 1 and 2 behave as expected.
 4. Start `DESKTOP-WIN10-2`.
 5. Attempt to sign in using the same account.
 6. Verify whether the workstation restriction prevents the unauthorized sign-in.
+![Log On To Workstation Restrictions](screenshots/05-workstation-restriction.png)
 
 ### Test B: Logon Hours Restriction
 
