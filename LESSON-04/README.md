@@ -42,14 +42,14 @@ By the end of this lesson, you should be able to:
 
 ### Objective
 
-Restrict the `jsmith` account so that it can only sign in to an authorized domain computer.
+Restrict the `asulude` account so that it can only sign in to an authorized domain computer.
 
 ### Steps
 
 1. Log in to the Domain Controller using an administrative account.
 2. Open **Server Manager**.
 3. Navigate to **Tools > Active Directory Users and Computers**.
-4. Locate the `jsmith` account under the HR Organizational Unit.
+4. Locate the `asulude` account under the HR Organizational Unit.
 5. Right-click the account and select **Properties**.
 6. Open the **Account** tab.
 7. Click **Log On To**.
@@ -59,7 +59,7 @@ Restrict the `jsmith` account so that it can only sign in to an authorized domai
 
 ### Expected Configuration
 
-The `jsmith` account should be allowed to sign in only to `DESKTOP-WIN10-1`.
+The `asulude` account should be allowed to sign in only to `DESKTOP-WIN10-1`.
 
 ### Evidence
 
@@ -76,7 +76,7 @@ Configure the `asulude` account to allow sign-in only during specific working ho
 ### Steps
 
 1. Open **Active Directory Users and Computers**.
-2. Locate the `mjohnson` account under the IT Organizational Unit.
+2. Locate the `asulude` account under the IT Organizational Unit.
 3. Right-click the account and select **Properties**.
 4. Open the **Account** tab.
 5. Click **Logon Hours**.
@@ -140,7 +140,7 @@ Restore normal sign-in permissions for the accounts used in this lab.
 
 ### Steps
 
-**For `jsmith`:**
+**For `asulude`:**
 
 1. Open the account properties in Active Directory Users and Computers.
 2. Navigate to the **Account** tab.
@@ -148,7 +148,7 @@ Restore normal sign-in permissions for the accounts used in this lab.
 4. Select **All computers**.
 5. Click **OK**.
 
-**For `mjohnson`:**
+**For `asulude`:**
 
 1. Open the account properties.
 2. Navigate to the **Account** tab.
@@ -187,21 +187,8 @@ After completing this lesson, you should be able to:
 - Restore normal account access by removing restrictions.
 - Manage basic user access controls through Active Directory Users and Computers.
 
-## Lab Structure
-
-```text
-LESSON-04/
-├── README.md
-└── screenshots/
-    ├── .gitkeep
-    ├── 01-logon-workstations.png
-    ├── 02-logon-hours.png
-    ├── 03-account-restriction-test.png
-    └── 04-restrictions-removed.png
-```
-
 ---
 
-**Lab Status:** In Progress
+**Lab Status:** Complete
 
 **Next Lesson:** Group Management in Active Directory
