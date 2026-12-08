@@ -86,7 +86,8 @@ corp.lab
 3. Enter `Company` as the OU name.
 4. Enable Protect container from accidental deletion.
 5. Click OK.
-
+![Company OU Created](screenshots/01-company-ou-created.png)
+![Main Company OUs](screenshots/06-main-company-ous-created.png)
 ### Task 3 – Create the Main Organizational Units
 
 Inside the `Company` OU, create:
@@ -97,6 +98,7 @@ Inside the `Company` OU, create:
 - Servers
 
 Enable protection against accidental deletion for each OU.
+![OU Hierarchy](screenshots/02-ou-hierarchy.png)
 
 ### Task 4 – Create Departmental OUs
 
@@ -109,6 +111,7 @@ Inside `Department`, create:
 - Finance
 
 These OUs provide a logical separation of user accounts according to their respective departments.
+![Departmental OUs](screenshots/07-departmental-ous-created.png)
 
 ### Task 5 – Create the Workstations OU
 
@@ -120,12 +123,15 @@ The lab clients are:
 
 - DESKTOP-WIN10-1
 - DESKTOP-WIN10-2
-
+![Workstations OU](screenshots/03-workstations-ou.png)
+![DESKTOP-WIN10-1 Moved](screenshots/04-desktop-win10-1-moved.png)
+![DESKTOP-WIN10-2 Moved](screenshots/05-desktop-win10-2-moved.png)
 ### Task 6 – Understand OU Protection
 
 The Protect container from accidental deletion option helps prevent the accidental deletion of important Active Directory OUs.
 
 This is an important administrative safeguard when managing production Active Directory environments.
+![OU Protection](screenshots/08-ou-protection.png)
 
 ## 7. Organizational Units vs Security Groups
 
