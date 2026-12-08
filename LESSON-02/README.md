@@ -194,4 +194,4 @@ The practical exercise covered the creation and organization of Active Directory
 
 **Domain:** corp.lab
 
-**Next Lesson:** LESSON 03 – Creating and Managing Active Directory Users and Security Groups.
+**Next Lesson:** LESSON 03 – User Account Management (Reset, Disable, Expire, Change)
