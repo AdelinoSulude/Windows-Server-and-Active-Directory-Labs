@@ -78,8 +78,8 @@ Three test user accounts were created in their respective departmental Organizat
 **Procedure:**
 
 1. Open Active Directory Users and Computers.
-2. Navigate to the HR OU.
-3. Locate the `jsmith` account.
+2. Navigate to the IT OU.
+3. Locate the `asulude` account.
 4. Right-click the account.
 5. Select Reset Password.
 6. Enter and confirm a new temporary password.
@@ -99,8 +99,8 @@ The user's password is reset, and the user is required to establish a new passwo
 
 **Procedure:**
 
-1. Navigate to the HR OU.
-2. Locate the `jsmith` account.
+1. Navigate to the IT OU.
+2. Locate the `asulude` account.
 3. Right-click the account.
 4. Select Disable Account.
 5. Confirm the operation.
@@ -141,8 +141,8 @@ The account is enabled again, restoring its ability to authenticate, subject to 
 **Procedure:**
 
 1. Open Active Directory Users and Computers.
-2. Navigate to the Finance OU.
-3. Open the properties of `dbrown`.
+2. Navigate to the IT OU.
+3. Open the properties of `asulude`.
 4. Select the Account tab.
 5. Locate the Account expires section.
 6. Select End of.
@@ -166,7 +166,7 @@ The account is configured to expire on the specified date.
 
 1. Open Active Directory Users and Computers.
 2. Navigate to the IT OU.
-3. Open the properties of `mjohnson`.
+3. Open the properties of `asulude`.
 4. Select the appropriate properties tab.
 5. Update the relevant user information.
 
