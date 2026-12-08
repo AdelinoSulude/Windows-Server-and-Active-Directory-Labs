@@ -24,9 +24,7 @@ The following accounts were created in Lesson 03 and will be reused in this lab.
 
 | Username | Department | Exercise |
 |---|---|---|
-| `jsmith` | HR | Log On To restrictions |
-| `mjohnson` | IT | Logon Hours restrictions |
-| `dbrown` | Finance | Additional testing |
+| `asulude` | IT | Logon Hours restrictions |
 
 ## Objectives
 
@@ -65,7 +63,7 @@ The `jsmith` account should be allowed to sign in only to `DESKTOP-WIN10-1`.
 
 ### Evidence
 
-![Log On To Workstation Restrictions](screenshots/01-logon-workstations.png)
+![Log On To Workstation Restrictions](screenshots/01-logon-hours1.png)
 
 ---
 
@@ -73,7 +71,7 @@ The `jsmith` account should be allowed to sign in only to `DESKTOP-WIN10-1`.
 
 ### Objective
 
-Configure the `mjohnson` account to allow sign-in only during specific working hours.
+Configure the `asulude` account to allow sign-in only during specific working hours.
 
 ### Steps
 
@@ -93,15 +91,14 @@ For this lab, use the following example schedule:
 
 | Day | Permitted Hours |
 |---|---|
-| Monday – Friday | 08:00 – 17:00 |
-| Saturday | Denied |
-| Sunday | Denied |
+| Monday – Sunday | 08:00 – 17:00 |
+| Tuesday | Denied |
 
 **Note:** The Logon Hours interface uses hourly time slots. The selected intervals must reflect the intended schedule as closely as possible.
 
 ### Evidence
 
-![Logon Hours Configuration](screenshots/02-logon-hours.png)
+![Logon Hours Configuration](screenshots/01-logon-hours.png)
 
 ---
 
@@ -114,7 +111,7 @@ Verify that the restrictions configured in Tasks 1 and 2 behave as expected.
 ### Test A: Workstation Restriction
 
 1. Start `DESKTOP-WIN10-1`.
-2. Attempt to sign in using the `jsmith` account.
+2. Attempt to sign in using the `asulude` account.
 3. Confirm that the authorized workstation allows the account to sign in.
 4. Start `DESKTOP-WIN10-2`.
 5. Attempt to sign in using the same account.
@@ -122,7 +119,7 @@ Verify that the restrictions configured in Tasks 1 and 2 behave as expected.
 
 ### Test B: Logon Hours Restriction
 
-1. Attempt to sign in using the `mjohnson` account during an allowed period.
+1. Attempt to sign in using the `asulude` account during an allowed period.
 2. Confirm that the account can authenticate.
 3. Test again during a denied period.
 4. Verify whether the account is prevented from signing in.
@@ -131,7 +128,7 @@ Verify that the restrictions configured in Tasks 1 and 2 behave as expected.
 
 ### Evidence
 
-![Account Restriction Testing](screenshots/03-account-restriction-test.png)
+![Account Restriction Testing](screenshots/02-account-restriction-test.png)
 
 ---
 
@@ -166,7 +163,7 @@ Confirm that both accounts can sign in without the restrictions configured in th
 
 ### Evidence
 
-![Account Restrictions Removed](screenshots/04-restrictions-removed.png)
+![Account Restrictions Removed](screenshots/03-restrictions-removed.png)
 
 ---
 
