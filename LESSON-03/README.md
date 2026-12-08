@@ -67,6 +67,7 @@ Three test user accounts were created in their respective departmental Organizat
 7. Set an initial password.
 8. Configure the appropriate password options.
 9. Complete the account creation process.
+![User Accounts Created](screenshots/01-user-accounts-created.png)
 
 ### Task 2 – Reset a User Password
 
@@ -88,6 +89,7 @@ Three test user accounts were created in their respective departmental Organizat
 **Expected outcome:**
 
 The user's password is reset, and the user is required to establish a new password during the next logon.
+![Password Reset](screenshots/02-password-reset.png)
 
 ### Task 3 – Disable a User Account
 
@@ -106,6 +108,9 @@ The user's password is reset, and the user is required to establish a new passwo
 **Expected outcome:**
 
 The user account becomes disabled and can no longer be used for normal domain authentication.
+![User Account Disabled](screenshots/03-user-account-disabled.png)
+
+![User Account Disabled](screenshots/03-user-account-disabled1.png)
 
 ### Task 4 – Enable a Disabled User Account
 
@@ -123,6 +128,9 @@ The user account becomes disabled and can no longer be used for normal domain au
 **Expected outcome:**
 
 The account is enabled again, restoring its ability to authenticate, subject to other account restrictions and policies.
+![User Account Enabled](screenshots/04-user-account-enabled.png)
+
+![User Account Enabled](screenshots/04-user-account-enabled1.png)
 
 ### Task 5 – Configure Account Expiration
 
@@ -146,6 +154,7 @@ The account is enabled again, restoring its ability to authenticate, subject to 
 The account is configured to expire on the specified date.
 
 **Important:** Account expiration does not delete the user object. The account remains in Active Directory, but authentication is restricted after expiration.
+![Account Expiration](screenshots/05-account-expiration.png)
 
 ### Task 6 – Modify User Account Properties
 
@@ -194,22 +203,7 @@ This preserves the account object and its attributes for administrative review a
 
 Account disabling alone does not complete a secure employee offboarding process. Existing sessions, active tokens, group memberships and access to other systems may require separate attention.
 
-## 7. Screenshots and Evidence
-
-Screenshots documenting the practical implementation are stored in the `screenshots` directory.
-
-| Screenshot | Description |
-|---|---|
-| 01-user-accounts-created.png | Test user accounts created |
-| 02-password-reset.png | User password reset |
-| 03-password-change-required.png | Password change at next logon configured |
-| 04-user-account-disabled.png | User account disabled |
-| 05-user-account-enabled.png | User account enabled |
-| 06-account-expiration.png | Account expiration configured |
-| 07-user-properties-updated.png | User account properties modified |
-| 08-user-account-verification.png | Final user account verification |
-
-## 8. Skills Demonstrated
+## 7. Skills Demonstrated
 
 - Active Directory user account administration.
 - Password reset and account recovery.
@@ -220,7 +214,7 @@ Screenshots documenting the practical implementation are stored in the `screensh
 - Windows Server administration.
 - IT Support N1/N2 operational procedures.
 
-## 9. Lab Status
+## 8. Lab Status
 
 **Status: COMPLETED**
 
