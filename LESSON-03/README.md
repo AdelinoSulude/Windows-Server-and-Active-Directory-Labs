@@ -228,4 +228,4 @@ All practical activities were performed using Active Directory Users and Compute
 
 **Domain:** corp.lab
 
-**Next Lesson:** LESSON 04 – Creating and Managing Active Directory Security Groups.
+**Next Lesson:** Lesson 04: User Account Management (Account and Time Restrictions)
