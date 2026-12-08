@@ -63,7 +63,7 @@ The `asulude` account should be allowed to sign in only to `DESKTOP-WIN10-1`.
 
 ### Evidence
 
-![Log On To Workstation Restrictions](screenshots/01-logon-hours1.png)
+![Log On To Workstation Restrictions](screenshots/05-workstation-restriction.png)
 
 ---
 
