@@ -182,21 +182,7 @@ Upon completing this lab, the following objectives should be achieved:
 - Active Directory object organization.
 - Understanding of Group Policy and delegated administration concepts.
 
-## 10. Screenshots and Evidence
-
-Screenshots documenting the practical implementation are stored in the `screenshots` directory.
-
-Recommended evidence:
-
-| Screenshot | Description |
-|---|---|
-| 01-company-ou-created.png | Company OU creation |
-| 02-ou-hierarchy.png | Complete OU hierarchy |
-| 03-departmental-ous.png | HR, IT and Finance OUs |
-| 04-workstations-ou.png | Workstations OU |
-| 05-ou-protection.png | Accidental deletion protection |
-
-## 11. Lab Status
+## 10. Lab Status
 
 **Status: COMPLETED**
 
