@@ -110,7 +110,7 @@ For the test account `asulude`, the profile path is:
 
 ### Evidence
 
-![Roaming Profile Shared Folder](screenshots/02-roaming-profile-folder.png)
+![Roaming Profile Shared Folder](screenshots/04-home-directory-configuration.png)
 
 ---
 
@@ -142,7 +142,7 @@ The `asulude` account should be able to access the network share and create a fo
 
 ### Evidence
 
-![Roaming Profile Share Access](screenshots/03-roaming-profile-access.png)
+![Roaming Profile Share Access](screenshots/02-home-folder-permissions.png)
 
 ---
 
@@ -210,7 +210,9 @@ The roaming profile should synchronize supported user profile settings and data 
 
 ### Evidence
 
-![Roaming Profile Validation](screenshots/06-roaming-profile-validation.png)
+![Roaming Profile Validation](screenshots/07-roaming-profile-test.png)
+
+![Roaming Profile Validation](screenshots/07-roaming-profile-test1.png)
 
 ---
 
@@ -239,7 +241,7 @@ The `asulude` account should have a dedicated network home directory mapped to d
 
 ### Evidence
 
-![Home Directory Configuration](screenshots/07-home-directory-configuration.png)
+![Home Directory Configuration](screenshots/04-home-directory-configuration.png)
 
 ---
 
@@ -266,9 +268,9 @@ The `H:` drive should be accessible to `asulude`, providing a dedicated network 
 
 ### Evidence
 
-![Home Directory Access](screenshots/08-home-directory-access.png)
+![Home Directory Access](screenshots/06-validate-home-directory.png)
 
-![Home Directory Write Test](screenshots/09-home-directory-write-test.png)
+![Home Directory Access](screenshots/06-validate-home-directory1.png)
 
 ---
 
