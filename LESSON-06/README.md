@@ -94,7 +94,7 @@ Configure standard account properties that can be reused when creating new IT us
 
 ### Evidence
 
-![Template Account Properties](screenshots/02-template-account-properties.png)
+![Template Account Properties](screenshots/01-template-account-properties.png)
 
 ---
 
@@ -116,7 +116,7 @@ Ensure the template account cannot be used as a normal interactive user account.
 
 ### Evidence
 
-![Template Account Disabled](screenshots/03-template-account-disabled.png)
+![Template Account Disabled](screenshots/04-template-account-disabled.png)
 
 ---
 
@@ -144,7 +144,7 @@ The new user account should inherit the applicable properties and group membersh
 
 ### Evidence
 
-![New User Created from Template](screenshots/04-new-user-from-template.png)
+![New User Created from Template](screenshots/03-new-user-from-template.png)
 
 ---
 
