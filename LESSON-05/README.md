@@ -72,7 +72,7 @@ Create a dedicated domain user account for the IT department.
 
 ### Evidence
 
-![IT User Account Created](screenshots/01-it-user-account-created.png)
+![IT User Folder Structure](screenshots/01-userdata-folder-structure.png)
 
 ---
 
