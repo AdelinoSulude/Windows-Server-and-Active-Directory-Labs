@@ -192,4 +192,4 @@ After completing this lesson, you should be able to:
 
 **Lab Status:** Complete
 
-**Next Lesson:** Group Management in Active Directory
+**Next Lesson:** Lesson 05: User Account Management (User Profiles and Home Directories)
