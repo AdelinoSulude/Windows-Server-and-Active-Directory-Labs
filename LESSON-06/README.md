@@ -144,7 +144,7 @@ The new user account should inherit the applicable properties and group membersh
 
 ### Evidence
 
-![New User Created from Template](screenshots/03-new-user-from-template.png)
+![New User Created from Template](screenshots/02-template-account-properties-copy.png)
 
 ---
 
@@ -170,7 +170,7 @@ The new user should have the standard properties and group memberships copied fr
 
 ### Evidence
 
-![New User Account Verification](screenshots/05-new-user-verification.png)
+![New User Account Verification](screenshots/01-template-account-properties.png)
 
 ---
 
