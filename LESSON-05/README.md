@@ -71,6 +71,7 @@ Create a dedicated domain user account for the IT department.
 7. Complete the account creation wizard.
 
 ### Evidence
+![IT user-accounts](screenshots/01-user-accounts-created.png)
 
 ![IT User Folder Structure](screenshots/01-userdata-folder-structure.png)
 
