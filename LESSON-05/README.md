@@ -183,9 +183,8 @@ The `.V6` suffix identifies the Windows profile version.
 
 ### Evidence
 
-![Roaming Profile Configuration](screenshots/04-roaming-profile-configuration.png)
+![Roaming Profile Configuration](screenshots/08-v6-suffix.png)
 
-![Roaming Profile Folder Created](screenshots/05-roaming-profile-created.png)
 
 ---
 
