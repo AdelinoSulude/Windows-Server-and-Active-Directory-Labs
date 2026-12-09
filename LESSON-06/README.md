@@ -203,22 +203,8 @@ After completing this lesson, you should be able to:
 - Create new domain users more efficiently.
 - Apply basic security practices when managing template accounts.
 
-## Lab Structure
-
-```text
-LESSON-06/
-├── README.md
-└── screenshots/
-    ├── .gitkeep
-    ├── 01-template-account-created.png
-    ├── 02-template-account-properties.png
-    ├── 03-template-account-disabled.png
-    ├── 04-new-user-from-template.png
-    └── 05-new-user-verification.png
-```
-
 ---
 
-**Lab Status:** Planned
+**Lab Status:** Complete
 
 **Next Lesson:** Group Management in Active Directory
