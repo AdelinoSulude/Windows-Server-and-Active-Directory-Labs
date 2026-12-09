@@ -306,24 +306,6 @@ After completing this lesson, you should be able to:
 - Verify user access to centralized storage.
 - Understand the differences between roaming profiles and home directories.
 
-## Lab Structure
-
-```text
-LESSON-05/
-├── README.md
-└── screenshots/
-    ├── .gitkeep
-    ├── 01-it-user-account-created.png
-    ├── 02-roaming-profile-folder.png
-    ├── 03-roaming-profile-access.png
-    ├── 04-roaming-profile-configuration.png
-    ├── 05-roaming-profile-created.png
-    ├── 06-roaming-profile-validation.png
-    ├── 07-home-directory-configuration.png
-    ├── 08-home-directory-access.png
-    └── 09-home-directory-write-test.png
-```
-
 ---
 
 **Lab Status:** Completed
