@@ -94,7 +94,7 @@ Create a centralized network location to store roaming user profiles.
 8. Set the share name to `Roaming Profile`.
 9. Configure the appropriate share and NTFS permissions.
 
-### Network Share Path
+### Network Share Path For Multiple Users at Once
 
 ```text
 \\WINSER2022-DC01\Roaming Profile\%username%
