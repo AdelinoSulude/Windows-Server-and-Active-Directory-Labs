@@ -62,10 +62,6 @@ Create a dedicated user account that will serve as a template for new IT departm
 
 **Important:** The template account should not be used as a normal employee account.
 
-### Evidence
-
-![Template User Account Created](screenshots/01-template-account-created.png)
-
 ---
 
 ## Task 2: Configure Template Account Properties
